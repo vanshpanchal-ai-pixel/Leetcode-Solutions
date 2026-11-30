@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [1357-apply-discount-every-n-orders](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Math
 |  |
 | ------- |
@@ -82,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
