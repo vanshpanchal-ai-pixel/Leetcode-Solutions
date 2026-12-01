@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0009-palindrome-number) |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -88,4 +90,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
