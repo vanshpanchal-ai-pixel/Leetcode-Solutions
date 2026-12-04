@@ -39,11 +39,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
