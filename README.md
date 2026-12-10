@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [1202-smallest-string-with-swaps](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
