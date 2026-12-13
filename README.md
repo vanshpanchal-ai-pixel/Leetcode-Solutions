@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
