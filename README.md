@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [1202-smallest-string-with-swaps](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Bit Manipulation
 |  |
@@ -185,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
