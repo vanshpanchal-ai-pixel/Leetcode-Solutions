@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -218,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
