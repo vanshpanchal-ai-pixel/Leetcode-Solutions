@@ -1,38 +1,62 @@
-<h2><a href="https://leetcode.com/problems/bulb-switcher">319. Bulb Switcher</a></h2><h3>Medium</h3><hr><p>There are <code>n</code> bulbs that are initially off. You first turn on all the bulbs, then&nbsp;you turn off every second bulb.</p>
+# LeetCode 319 – Bulb Switcher
 
-<p>On the third round, you toggle every third bulb (turning on if it&#39;s off or turning off if it&#39;s on). For the <code>i<sup>th</sup></code> round, you toggle every <code>i</code> bulb. For the <code>n<sup>th</sup></code> round, you only toggle the last bulb.</p>
+**Difficulty:** Medium  
+**Topic:** Math, Number Theory  
+**Approach:** Perfect Squares
 
-<p>Return <em>the number of bulbs that are on after <code>n</code> rounds</em>.</p>
+### 💡 Intuition
 
-<p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/05/bulb.jpg" style="width: 421px; height: 321px;" />
-<pre>
-<strong>Input:</strong> n = 3
-<strong>Output:</strong> 1
-<strong>Explanation:</strong> At first, the three bulbs are [off, off, off].
-After the first round, the three bulbs are [on, on, on].
-After the second round, the three bulbs are [on, off, on].
-After the third round, the three bulbs are [on, off, off]. 
-So you should return 1 because there is only one bulb is on.</pre>
+Initially, all bulbs are OFF. In each round, we toggle bulbs at positions divisible by the current round number.
 
-<p><strong class="example">Example 2:</strong></p>
+A bulb at position `k` gets toggled once for every divisor of `k`.
 
-<pre>
-<strong>Input:</strong> n = 0
-<strong>Output:</strong> 0
-</pre>
+- If the number of divisors is even, the bulb ends up OFF.
+- If the number of divisors is odd, the bulb ends up ON.
 
-<p><strong class="example">Example 3:</strong></p>
+Normally, divisors occur in pairs. For example:
 
-<pre>
-<strong>Input:</strong> n = 1
-<strong>Output:</strong> 1
-</pre>
+- `6 = (1, 6), (2, 3)` → 4 factors (even).
+- `9 = (1, 9), (3, 3)` → 3 factors (odd).
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+**Key Observation:** Only perfect squares have an odd number of divisors because their square root pairs with itself.
 
-<ul>
-	<li><code>0 &lt;= n &lt;= 10<sup>9</sup></code></li>
-</ul>
+### 🚀 Optimized Approach
+
+Instead of simulating every round and toggling every bulb, we simply count the perfect squares between `1` and `n`.
+
+The number of perfect squares less than or equal to `n` is:
+
+\[
+Answer = \lfloor\sqrt{n}\rfloor
+\]
+
+### Python Solution
+
+```python
+class Solution(object):
+    def bulbSwitch(self, n):
+        return int(n ** 0.5)
+```
+
+### Complexity Analysis
+
+- **Time Complexity:** O(1) – Only one square-root calculation.
+- **Space Complexity:** O(1) – No additional array or data structure required.
+
+### Example
+
+**Input:** `n = 30`
+
+Perfect squares:
+
+`1, 4, 9, 16, 25`
+
+There are 5 perfect squares.
+
+**Output:** `5`
+
+### 🧠 Key Learning
+
+A problem that initially looks like an array simulation can sometimes be optimized using mathematical observations.
+
+**Remember:** Perfect squares are the only positive integers with an odd number of factors.
