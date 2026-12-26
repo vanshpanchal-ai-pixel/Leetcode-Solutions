@@ -4,12 +4,11 @@ class Solution(object):
         :type bulbs: List[int]
         :rtype: List[int]
         """
-        l = []
+        s = set()
         for bulb in bulbs:
-            if bulb in l:
-                l.remove(bulb)
+            if bulb in s:
+                s.remove(bulb)
             else :
-                l.append(bulb)
+                s.add(bulb)
 
-        ans = sorted(l)
-        return ans
+        return sorted(s)
