@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
 |  |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/vanshpanchal-ai-pixel/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
